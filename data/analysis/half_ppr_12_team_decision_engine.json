@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:29:10.534546+00:00",
+  "generated_at": "2026-12-08T02:14:29.398417+00:00",
   "engine_version": "5.0",
   "league": "half_ppr_12_team",
   "week": 13,
@@ -155,8 +155,8 @@
       "injury_status": null,
       "injury_body_part": null,
       "injury_notes": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 7,
       "performance": {
         "games": 6,
         "fppg": 6.02,
@@ -192,10 +192,10 @@
         }
       ],
       "decision_model": {
-        "overall": 64.8,
+        "overall": 62.8,
         "production": 9.6,
         "opportunity": 20.2,
-        "role": 10,
+        "role": 8,
         "roster_fit": 9.3,
         "replacement_value": 5.8,
         "schedule": 2.5,
@@ -1568,7 +1568,7 @@
       "injury_body_part": "Hamstring",
       "injury_notes": "Strain",
       "depth_chart_position": "RB",
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "performance": {
         "games": 7,
         "fppg": 4.49,
@@ -4799,6 +4799,74 @@
       "waiver_rank": 71
     },
     {
+      "player_id": "6828",
+      "name": "A.J. Dillon",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "PHI",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": null,
+      "depth_chart_order": null,
+      "performance": {
+        "games": 5,
+        "fppg": 1.54,
+        "last3_avg": 1.73,
+        "last3_points": [
+          1.9,
+          1.2,
+          2.1
+        ],
+        "targets": 4.0,
+        "carries": 9.0,
+        "receptions": 3.0,
+        "rush_yards": 18.0,
+        "rec_yards": 19.0,
+        "trend": 0.19
+      },
+      "upcoming_schedule": [
+        {
+          "week": 14,
+          "opponent": "IND"
+        },
+        {
+          "week": 15,
+          "opponent": "SEA"
+        },
+        {
+          "week": 16,
+          "opponent": "HOU"
+        },
+        {
+          "week": 17,
+          "opponent": "SF"
+        },
+        {
+          "week": 18,
+          "opponent": "NYG"
+        }
+      ],
+      "decision_model": {
+        "overall": 41.0,
+        "production": 2.3,
+        "opportunity": 5.8,
+        "role": 10,
+        "roster_fit": 9.3,
+        "replacement_value": 3.9,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 5,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "DEEP STASH",
+      "waiver_rank": 72
+    },
+    {
       "player_id": "12471",
       "name": "DJ Giddens",
       "position": "RB",
@@ -4864,7 +4932,7 @@
         "structural_demand_bonus": 7.0
       },
       "recommendation": "DEEP STASH",
-      "waiver_rank": 72
+      "waiver_rank": 73
     },
     {
       "player_id": "10226",
@@ -4932,7 +5000,7 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "DEEP STASH",
-      "waiver_rank": 73
+      "waiver_rank": 74
     },
     {
       "player_id": "4037",
@@ -4998,74 +5066,6 @@
         "trend": "STEADY",
         "games_sampled": 12,
         "structural_demand_bonus": 6.5
-      },
-      "recommendation": "DEEP STASH",
-      "waiver_rank": 74
-    },
-    {
-      "player_id": "7002",
-      "name": "Juwan Johnson",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "NO",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "injury_notes": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 1,
-      "performance": {
-        "games": 11,
-        "fppg": 6.5,
-        "last3_avg": 1.53,
-        "last3_points": [
-          3.8,
-          0.0,
-          0.8
-        ],
-        "targets": 6.0,
-        "carries": 0.0,
-        "receptions": 3.0,
-        "rush_yards": 0.0,
-        "rec_yards": 31.0,
-        "trend": -4.97
-      },
-      "upcoming_schedule": [
-        {
-          "week": 14,
-          "opponent": "CAR"
-        },
-        {
-          "week": 15,
-          "opponent": "TB"
-        },
-        {
-          "week": 16,
-          "opponent": "ARI"
-        },
-        {
-          "week": 17,
-          "opponent": "ATL"
-        },
-        {
-          "week": 18,
-          "opponent": "TB"
-        }
-      ],
-      "decision_model": {
-        "overall": 40.1,
-        "production": 2.1,
-        "opportunity": 2.7,
-        "role": 20,
-        "roster_fit": 9.3,
-        "replacement_value": 4.3,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "FALLING",
-        "games_sampled": 11,
-        "structural_demand_bonus": 1.0
       },
       "recommendation": "DEEP STASH",
       "waiver_rank": 75
@@ -5163,10 +5163,10 @@
         {
           "name": "DeMario Douglas",
           "model": {
-            "overall": 45.3,
+            "overall": 42.0,
             "production": 6.3,
             "opportunity": 6.3,
-            "role": 11,
+            "role": 7.7,
             "roster_fit": 7.5,
             "replacement_value": 6.4,
             "schedule": 2.5,
