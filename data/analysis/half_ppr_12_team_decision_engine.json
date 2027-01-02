@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:58:48.937480+00:00",
+  "generated_at": "2027-01-02T06:41:29.706038+00:00",
   "engine_version": "5.0",
   "league": "half_ppr_12_team",
   "week": 17,
@@ -7,6 +7,58 @@
   "league_size": 12,
   "my_roster_id": 3,
   "waiver_rankings": [
+    {
+      "player_id": "11435",
+      "name": "Emanuel Wilson",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "SEA",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "performance": {
+        "games": 11,
+        "fppg": 10.43,
+        "last3_avg": 10.07,
+        "last3_points": [
+          7.2,
+          10.1,
+          12.9
+        ],
+        "targets": 7.0,
+        "carries": 43.0,
+        "receptions": 5.0,
+        "rush_yards": 234.0,
+        "rec_yards": 43.0,
+        "trend": -0.36
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "LA"
+        }
+      ],
+      "decision_model": {
+        "overall": 74.5,
+        "production": 13.6,
+        "opportunity": 22.5,
+        "role": 11,
+        "roster_fit": 11.1,
+        "replacement_value": 7.0,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 11,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "PRIORITY ADD",
+      "waiver_rank": 1
+    },
     {
       "player_id": "13670",
       "name": "Harrison Wallace III",
@@ -57,7 +109,7 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "PRIORITY ADD",
-      "waiver_rank": 1
+      "waiver_rank": 2
     },
     {
       "player_id": "8129",
@@ -96,12 +148,12 @@
         }
       ],
       "decision_model": {
-        "overall": 70.8,
+        "overall": 70.7,
         "production": 11.9,
         "opportunity": 21.6,
         "role": 10,
         "roster_fit": 11.1,
-        "replacement_value": 6.7,
+        "replacement_value": 6.5,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -109,7 +161,7 @@
         "structural_demand_bonus": 7.0
       },
       "recommendation": "PRIORITY ADD",
-      "waiver_rank": 2
+      "waiver_rank": 3
     },
     {
       "player_id": "12472",
@@ -148,68 +200,16 @@
         }
       ],
       "decision_model": {
-        "overall": 68.3,
+        "overall": 68.1,
         "production": 15.7,
         "opportunity": 17.6,
         "role": 5,
         "roster_fit": 11.1,
-        "replacement_value": 7.7,
+        "replacement_value": 7.5,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "RISING",
         "games_sampled": 10,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "ADD",
-      "waiver_rank": 3
-    },
-    {
-      "player_id": "5892",
-      "name": "David Montgomery",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "HOU",
-      "status": "Inactive",
-      "injury_status": "IR",
-      "injury_body_part": "Foot",
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 3,
-      "performance": {
-        "games": 8,
-        "fppg": 8.46,
-        "last3_avg": 8.57,
-        "last3_points": [
-          13.9,
-          5.9,
-          5.9
-        ],
-        "targets": 12.0,
-        "carries": 46.0,
-        "receptions": 9.0,
-        "rush_yards": 152.0,
-        "rec_yards": 60.0,
-        "trend": 0.1
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "TEN"
-        }
-      ],
-      "decision_model": {
-        "overall": 63.8,
-        "production": 11.6,
-        "opportunity": 25,
-        "role": 0,
-        "roster_fit": 11.1,
-        "replacement_value": 6.6,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 8,
         "structural_demand_bonus": 7.0
       },
       "recommendation": "ADD",
@@ -268,6 +268,58 @@
       "waiver_rank": 5
     },
     {
+      "player_id": "5892",
+      "name": "David Montgomery",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "HOU",
+      "status": "Inactive",
+      "injury_status": "IR",
+      "injury_body_part": "Foot",
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 3,
+      "performance": {
+        "games": 8,
+        "fppg": 8.46,
+        "last3_avg": 8.57,
+        "last3_points": [
+          13.9,
+          5.9,
+          5.9
+        ],
+        "targets": 12.0,
+        "carries": 46.0,
+        "receptions": 9.0,
+        "rush_yards": 152.0,
+        "rec_yards": 60.0,
+        "trend": 0.1
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "TEN"
+        }
+      ],
+      "decision_model": {
+        "overall": 63.7,
+        "production": 11.6,
+        "opportunity": 25,
+        "role": 0,
+        "roster_fit": 11.1,
+        "replacement_value": 6.5,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 8,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "ADD",
+      "waiver_rank": 6
+    },
+    {
       "player_id": "6797",
       "name": "Justin Herbert",
       "position": "QB",
@@ -317,7 +369,7 @@
         "structural_demand_bonus": 0.0
       },
       "recommendation": "ADD",
-      "waiver_rank": 6
+      "waiver_rank": 7
     },
     {
       "player_id": "7002",
@@ -367,58 +419,6 @@
         "trend": "RISING",
         "games_sampled": 14,
         "structural_demand_bonus": 1.0
-      },
-      "recommendation": "ADD",
-      "waiver_rank": 7
-    },
-    {
-      "player_id": "11655",
-      "name": "Tyrone Tracy Jr.",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "NYG",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
-      "performance": {
-        "games": 10,
-        "fppg": 5.15,
-        "last3_avg": 6.7,
-        "last3_points": [
-          1.7,
-          12.6,
-          5.8
-        ],
-        "targets": 5.0,
-        "carries": 26.0,
-        "receptions": 4.0,
-        "rush_yards": 91.0,
-        "rec_yards": 30.0,
-        "trend": 1.55
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "PHI"
-        }
-      ],
-      "decision_model": {
-        "overall": 61.1,
-        "production": 9.0,
-        "opportunity": 14.0,
-        "role": 11,
-        "roster_fit": 11.1,
-        "replacement_value": 6.0,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 10,
-        "structural_demand_bonus": 7.0
       },
       "recommendation": "ADD",
       "waiver_rank": 8
@@ -476,6 +476,58 @@
       "waiver_rank": 9
     },
     {
+      "player_id": "11655",
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "NYG",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "performance": {
+        "games": 10,
+        "fppg": 5.15,
+        "last3_avg": 6.7,
+        "last3_points": [
+          1.7,
+          12.6,
+          5.8
+        ],
+        "targets": 5.0,
+        "carries": 26.0,
+        "receptions": 4.0,
+        "rush_yards": 91.0,
+        "rec_yards": 30.0,
+        "trend": 1.55
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "PHI"
+        }
+      ],
+      "decision_model": {
+        "overall": 60.9,
+        "production": 9.0,
+        "opportunity": 14.0,
+        "role": 11,
+        "roster_fit": 11.1,
+        "replacement_value": 5.8,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 10,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "ADD",
+      "waiver_rank": 10
+    },
+    {
       "player_id": "9757",
       "name": "Kendre Miller",
       "position": "RB",
@@ -512,12 +564,12 @@
         }
       ],
       "decision_model": {
-        "overall": 60.9,
+        "overall": 60.7,
         "production": 6.3,
         "opportunity": 18.9,
         "role": 10,
         "roster_fit": 11.1,
-        "replacement_value": 5.3,
+        "replacement_value": 5.1,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -525,7 +577,7 @@
         "structural_demand_bonus": 7.0
       },
       "recommendation": "ADD",
-      "waiver_rank": 10
+      "waiver_rank": 11
     },
     {
       "player_id": "11583",
@@ -564,12 +616,12 @@
         }
       ],
       "decision_model": {
-        "overall": 59.9,
+        "overall": 59.7,
         "production": 9.4,
         "opportunity": 12.2,
         "role": 11,
         "roster_fit": 11.1,
-        "replacement_value": 6.1,
+        "replacement_value": 5.9,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -577,7 +629,54 @@
         "structural_demand_bonus": 7.0
       },
       "recommendation": "ADD",
-      "waiver_rank": 11
+      "waiver_rank": 12
+    },
+    {
+      "player_id": "6865",
+      "name": "Colby Parkinson",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "LAR",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 1,
+      "performance": {
+        "games": 13,
+        "fppg": 4.38,
+        "last3_avg": 7.47,
+        "last3_points": [
+          6.3,
+          11.1,
+          5.0
+        ],
+        "targets": 21.0,
+        "carries": 0.0,
+        "receptions": 16.0,
+        "rush_yards": 0.0,
+        "rec_yards": 144.0,
+        "trend": 3.09
+      },
+      "upcoming_schedule": [],
+      "decision_model": {
+        "overall": 59.3,
+        "production": 10.1,
+        "opportunity": 9.5,
+        "role": 20,
+        "roster_fit": 9.3,
+        "replacement_value": 5.8,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "RISING",
+        "games_sampled": 13,
+        "structural_demand_bonus": 1.0
+      },
+      "recommendation": "ADD",
+      "waiver_rank": 13
     },
     {
       "player_id": "9228",
@@ -629,7 +728,7 @@
         "structural_demand_bonus": 0.0
       },
       "recommendation": "ADD",
-      "waiver_rank": 12
+      "waiver_rank": 14
     },
     {
       "player_id": "11628",
@@ -681,7 +780,7 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "ADD",
-      "waiver_rank": 13
+      "waiver_rank": 15
     },
     {
       "player_id": "11762",
@@ -733,7 +832,7 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "ADD",
-      "waiver_rank": 14
+      "waiver_rank": 16
     },
     {
       "player_id": "13405",
@@ -772,12 +871,12 @@
         }
       ],
       "decision_model": {
-        "overall": 58.5,
+        "overall": 58.4,
         "production": 7.3,
         "opportunity": 13.1,
         "role": 11,
         "roster_fit": 11.1,
-        "replacement_value": 5.5,
+        "replacement_value": 5.3,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "RISING",
@@ -785,7 +884,7 @@
         "structural_demand_bonus": 7.0
       },
       "recommendation": "ADD",
-      "waiver_rank": 15
+      "waiver_rank": 17
     },
     {
       "player_id": "7600",
@@ -837,7 +936,59 @@
         "structural_demand_bonus": 1.0
       },
       "recommendation": "ADD",
-      "waiver_rank": 16
+      "waiver_rank": 18
+    },
+    {
+      "player_id": "8207",
+      "name": "Tyler Goodson",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "DAL",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "performance": {
+        "games": 7,
+        "fppg": 3.39,
+        "last3_avg": 5.03,
+        "last3_points": [
+          4.3,
+          7.7,
+          3.1
+        ],
+        "targets": 4.0,
+        "carries": 26.0,
+        "receptions": 3.0,
+        "rush_yards": 112.0,
+        "rec_yards": 24.0,
+        "trend": 1.65
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "WAS"
+        }
+      ],
+      "decision_model": {
+        "overall": 57.7,
+        "production": 6.8,
+        "opportunity": 13.5,
+        "role": 11,
+        "roster_fit": 11.1,
+        "replacement_value": 5.2,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 7,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "WATCH",
+      "waiver_rank": 19
     },
     {
       "player_id": "10213",
@@ -889,7 +1040,7 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "WATCH",
-      "waiver_rank": 17
+      "waiver_rank": 20
     },
     {
       "player_id": "11566",
@@ -941,7 +1092,7 @@
         "structural_demand_bonus": 0.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 18
+      "waiver_rank": 21
     },
     {
       "player_id": "11593",
@@ -993,7 +1144,7 @@
         "structural_demand_bonus": 1.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 19
+      "waiver_rank": 22
     },
     {
       "player_id": "11588",
@@ -1032,12 +1183,12 @@
         }
       ],
       "decision_model": {
-        "overall": 57.1,
+        "overall": 56.9,
         "production": 8.1,
         "opportunity": 12.6,
         "role": 10,
         "roster_fit": 11.1,
-        "replacement_value": 5.7,
+        "replacement_value": 5.6,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -1045,59 +1196,7 @@
         "structural_demand_bonus": 7.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 20
-    },
-    {
-      "player_id": "9226",
-      "name": "De'Von Achane",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "MIA",
-      "status": "Inactive",
-      "injury_status": "IR",
-      "injury_body_part": "Knee - ACL",
-      "injury_notes": "Surgery",
-      "depth_chart_position": "RB",
-      "depth_chart_order": 5,
-      "performance": {
-        "games": 3,
-        "fppg": 7.03,
-        "last3_avg": 7.03,
-        "last3_points": [
-          8.6,
-          10.8,
-          1.7
-        ],
-        "targets": 12.0,
-        "carries": 34.0,
-        "receptions": 7.0,
-        "rush_yards": 127.0,
-        "rec_yards": 49.0,
-        "trend": 0.0
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "NE"
-        }
-      ],
-      "decision_model": {
-        "overall": 56.9,
-        "production": 9.5,
-        "opportunity": 20.7,
-        "role": 0,
-        "roster_fit": 11.1,
-        "replacement_value": 6.1,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 3,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "WATCH",
-      "waiver_rank": 21
+      "waiver_rank": 23
     },
     {
       "player_id": "12522",
@@ -1149,7 +1248,59 @@
         "structural_demand_bonus": 0.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 22
+      "waiver_rank": 24
+    },
+    {
+      "player_id": "9226",
+      "name": "De'Von Achane",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "MIA",
+      "status": "Inactive",
+      "injury_status": "IR",
+      "injury_body_part": "Knee - ACL",
+      "injury_notes": "Surgery",
+      "depth_chart_position": "RB",
+      "depth_chart_order": 5,
+      "performance": {
+        "games": 3,
+        "fppg": 7.03,
+        "last3_avg": 7.03,
+        "last3_points": [
+          8.6,
+          10.8,
+          1.7
+        ],
+        "targets": 12.0,
+        "carries": 34.0,
+        "receptions": 7.0,
+        "rush_yards": 127.0,
+        "rec_yards": 49.0,
+        "trend": 0.0
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "NE"
+        }
+      ],
+      "decision_model": {
+        "overall": 56.7,
+        "production": 9.5,
+        "opportunity": 20.7,
+        "role": 0,
+        "roster_fit": 11.1,
+        "replacement_value": 5.9,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 3,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "WATCH",
+      "waiver_rank": 25
     },
     {
       "player_id": "4892",
@@ -1201,7 +1352,7 @@
         "structural_demand_bonus": 0.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 23
+      "waiver_rank": 26
     },
     {
       "player_id": "13421",
@@ -1253,7 +1404,7 @@
         "structural_demand_bonus": 1.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 24
+      "waiver_rank": 27
     },
     {
       "player_id": "10232",
@@ -1305,59 +1456,7 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "WATCH",
-      "waiver_rank": 25
-    },
-    {
-      "player_id": "8116",
-      "name": "Pierre Strong",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "PIT",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "injury_notes": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
-      "performance": {
-        "games": 4,
-        "fppg": 4.25,
-        "last3_avg": 4.57,
-        "last3_points": [
-          9.2,
-          0.2,
-          4.3
-        ],
-        "targets": 8.0,
-        "carries": 20.0,
-        "receptions": 7.0,
-        "rush_yards": 52.0,
-        "rec_yards": 50.0,
-        "trend": 0.32
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "BAL"
-        }
-      ],
-      "decision_model": {
-        "overall": 54.7,
-        "production": 6.2,
-        "opportunity": 12.6,
-        "role": 10,
-        "roster_fit": 11.1,
-        "replacement_value": 5.2,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 4,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "WATCH",
-      "waiver_rank": 26
+      "waiver_rank": 28
     },
     {
       "player_id": "3214",
@@ -1409,59 +1508,59 @@
         "structural_demand_bonus": 1.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 27
+      "waiver_rank": 29
     },
     {
-      "player_id": "8207",
-      "name": "Tyler Goodson",
+      "player_id": "8116",
+      "name": "Pierre Strong",
       "position": "RB",
       "fantasy_positions": [
         "RB"
       ],
-      "team": "DAL",
+      "team": "PIT",
       "status": "Active",
-      "injury_status": "Questionable",
-      "injury_body_part": "Knee",
+      "injury_status": null,
+      "injury_body_part": null,
       "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
+      "depth_chart_position": null,
+      "depth_chart_order": null,
       "performance": {
-        "games": 7,
-        "fppg": 3.39,
-        "last3_avg": 5.03,
+        "games": 4,
+        "fppg": 4.25,
+        "last3_avg": 4.57,
         "last3_points": [
-          4.3,
-          7.7,
-          3.1
+          9.2,
+          0.2,
+          4.3
         ],
-        "targets": 4.0,
-        "carries": 26.0,
-        "receptions": 3.0,
-        "rush_yards": 112.0,
-        "rec_yards": 24.0,
-        "trend": 1.65
+        "targets": 8.0,
+        "carries": 20.0,
+        "receptions": 7.0,
+        "rush_yards": 52.0,
+        "rec_yards": 50.0,
+        "trend": 0.32
       },
       "upcoming_schedule": [
         {
           "week": 18,
-          "opponent": "WAS"
+          "opponent": "BAL"
         }
       ],
       "decision_model": {
-        "overall": 54.6,
-        "production": 6.8,
-        "opportunity": 13.5,
-        "role": 7.7,
+        "overall": 54.5,
+        "production": 6.2,
+        "opportunity": 12.6,
+        "role": 10,
         "roster_fit": 11.1,
-        "replacement_value": 5.4,
+        "replacement_value": 5.1,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
-        "games_sampled": 7,
+        "games_sampled": 4,
         "structural_demand_bonus": 7.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 28
+      "waiver_rank": 30
     },
     {
       "player_id": "12498",
@@ -1513,105 +1612,6 @@
         "structural_demand_bonus": 1.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 29
-    },
-    {
-      "player_id": "13305",
-      "name": "Mike Washington Jr.",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "LV",
-      "status": "Active",
-      "injury_status": "Questionable",
-      "injury_body_part": "Concussion",
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
-      "performance": {
-        "games": 15,
-        "fppg": 4.05,
-        "last3_avg": 5.13,
-        "last3_points": [
-          5.8,
-          6.4,
-          3.2
-        ],
-        "targets": 1.0,
-        "carries": 27.0,
-        "receptions": 1.0,
-        "rush_yards": 150.0,
-        "rec_yards": -1.0,
-        "trend": 1.08
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "KC"
-        }
-      ],
-      "decision_model": {
-        "overall": 53.6,
-        "production": 6.9,
-        "opportunity": 12.6,
-        "role": 7.7,
-        "roster_fit": 11.1,
-        "replacement_value": 5.4,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 15,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "WATCH",
-      "waiver_rank": 30
-    },
-    {
-      "player_id": "6865",
-      "name": "Colby Parkinson",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "LAR",
-      "status": "Active",
-      "injury_status": "Questionable",
-      "injury_body_part": "Hip",
-      "injury_notes": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 1,
-      "performance": {
-        "games": 13,
-        "fppg": 4.38,
-        "last3_avg": 7.47,
-        "last3_points": [
-          6.3,
-          11.1,
-          5.0
-        ],
-        "targets": 21.0,
-        "carries": 0.0,
-        "receptions": 16.0,
-        "rush_yards": 0.0,
-        "rec_yards": 144.0,
-        "trend": 3.09
-      },
-      "upcoming_schedule": [],
-      "decision_model": {
-        "overall": 53.3,
-        "production": 10.1,
-        "opportunity": 9.5,
-        "role": 14.0,
-        "roster_fit": 9.3,
-        "replacement_value": 5.8,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "RISING",
-        "games_sampled": 13,
-        "structural_demand_bonus": 1.0
-      },
-      "recommendation": "WATCH",
       "waiver_rank": 31
     },
     {
@@ -1651,12 +1651,12 @@
         }
       ],
       "decision_model": {
-        "overall": 53.2,
+        "overall": 53.0,
         "production": 11.1,
         "opportunity": 14.4,
         "role": 0,
         "roster_fit": 11.1,
-        "replacement_value": 6.5,
+        "replacement_value": 6.3,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -1665,58 +1665,6 @@
       },
       "recommendation": "WATCH",
       "waiver_rank": 32
-    },
-    {
-      "player_id": "11647",
-      "name": "Kimani Vidal",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "LAC",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
-      "performance": {
-        "games": 10,
-        "fppg": 5.3,
-        "last3_avg": 4.73,
-        "last3_points": [
-          2.4,
-          6.4,
-          5.4
-        ],
-        "targets": 8.0,
-        "carries": 14.0,
-        "receptions": 7.0,
-        "rush_yards": 55.0,
-        "rec_yards": 52.0,
-        "trend": -0.57
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "DEN"
-        }
-      ],
-      "decision_model": {
-        "overall": 53.0,
-        "production": 6.4,
-        "opportunity": 9.9,
-        "role": 11,
-        "roster_fit": 11.1,
-        "replacement_value": 5.3,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 10,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "WATCH",
-      "waiver_rank": 33
     },
     {
       "player_id": "11729",
@@ -1755,16 +1703,68 @@
         }
       ],
       "decision_model": {
-        "overall": 53.0,
+        "overall": 52.9,
         "production": 7.0,
         "opportunity": 11.7,
         "role": 7.7,
         "roster_fit": 11.1,
-        "replacement_value": 5.4,
+        "replacement_value": 5.3,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
         "games_sampled": 14,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "WATCH",
+      "waiver_rank": 33
+    },
+    {
+      "player_id": "11647",
+      "name": "Kimani Vidal",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "LAC",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "performance": {
+        "games": 10,
+        "fppg": 5.3,
+        "last3_avg": 4.73,
+        "last3_points": [
+          2.4,
+          6.4,
+          5.4
+        ],
+        "targets": 8.0,
+        "carries": 14.0,
+        "receptions": 7.0,
+        "rush_yards": 55.0,
+        "rec_yards": 52.0,
+        "trend": -0.57
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "DEN"
+        }
+      ],
+      "decision_model": {
+        "overall": 52.8,
+        "production": 6.4,
+        "opportunity": 9.9,
+        "role": 11,
+        "roster_fit": 11.1,
+        "replacement_value": 5.1,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 10,
         "structural_demand_bonus": 7.0
       },
       "recommendation": "WATCH",
@@ -1807,12 +1807,12 @@
         }
       ],
       "decision_model": {
-        "overall": 53.0,
+        "overall": 52.8,
         "production": 4.5,
         "opportunity": 11.7,
         "role": 11,
         "roster_fit": 11.1,
-        "replacement_value": 4.8,
+        "replacement_value": 4.6,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -1859,12 +1859,12 @@
         }
       ],
       "decision_model": {
-        "overall": 52.8,
+        "overall": 52.6,
         "production": 6.7,
         "opportunity": 9.0,
         "role": 11,
         "roster_fit": 11.1,
-        "replacement_value": 5.4,
+        "replacement_value": 5.2,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -1873,58 +1873,6 @@
       },
       "recommendation": "WATCH",
       "waiver_rank": 36
-    },
-    {
-      "player_id": "11199",
-      "name": "Emari Demercado",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "HOU",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
-      "performance": {
-        "games": 7,
-        "fppg": 2.43,
-        "last3_avg": 3.53,
-        "last3_points": [
-          3.9,
-          0.0,
-          6.7
-        ],
-        "targets": 4.0,
-        "carries": 19.0,
-        "receptions": 3.0,
-        "rush_yards": 87.0,
-        "rec_yards": 4.0,
-        "trend": 1.1
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "TEN"
-        }
-      ],
-      "decision_model": {
-        "overall": 52.0,
-        "production": 4.8,
-        "opportunity": 10.4,
-        "role": 11,
-        "roster_fit": 11.1,
-        "replacement_value": 4.9,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 7,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "WATCH",
-      "waiver_rank": 37
     },
     {
       "player_id": "8119",
@@ -1976,59 +1924,7 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "WATCH",
-      "waiver_rank": 38
-    },
-    {
-      "player_id": "13424",
-      "name": "Seth McGowan",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "IND",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
-      "performance": {
-        "games": 13,
-        "fppg": 4.64,
-        "last3_avg": 5.47,
-        "last3_points": [
-          1.3,
-          11.5,
-          3.6
-        ],
-        "targets": 2.0,
-        "carries": 12.0,
-        "receptions": 2.0,
-        "rush_yards": 83.0,
-        "rec_yards": 11.0,
-        "trend": 0.83
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "JAX"
-        }
-      ],
-      "decision_model": {
-        "overall": 51.1,
-        "production": 7.4,
-        "opportunity": 6.3,
-        "role": 11,
-        "roster_fit": 11.1,
-        "replacement_value": 5.5,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 13,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "WATCH",
-      "waiver_rank": 39
+      "waiver_rank": 37
     },
     {
       "player_id": "9504",
@@ -2080,7 +1976,7 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "WATCH",
-      "waiver_rank": 40
+      "waiver_rank": 38
     },
     {
       "player_id": "12494",
@@ -2132,7 +2028,59 @@
         "structural_demand_bonus": 0.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 41
+      "waiver_rank": 39
+    },
+    {
+      "player_id": "13424",
+      "name": "Seth McGowan",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "IND",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "performance": {
+        "games": 13,
+        "fppg": 4.64,
+        "last3_avg": 5.47,
+        "last3_points": [
+          1.3,
+          11.5,
+          3.6
+        ],
+        "targets": 2.0,
+        "carries": 12.0,
+        "receptions": 2.0,
+        "rush_yards": 83.0,
+        "rec_yards": 11.0,
+        "trend": 0.83
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "JAX"
+        }
+      ],
+      "decision_model": {
+        "overall": 50.9,
+        "production": 7.4,
+        "opportunity": 6.3,
+        "role": 11,
+        "roster_fit": 11.1,
+        "replacement_value": 5.4,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 13,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "WATCH",
+      "waiver_rank": 40
     },
     {
       "player_id": "11370",
@@ -2171,12 +2119,12 @@
         }
       ],
       "decision_model": {
-        "overall": 50.4,
+        "overall": 50.2,
         "production": 7.3,
         "opportunity": 5.4,
         "role": 11,
         "roster_fit": 11.1,
-        "replacement_value": 5.5,
+        "replacement_value": 5.3,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -2184,7 +2132,7 @@
         "structural_demand_bonus": 7.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 42
+      "waiver_rank": 41
     },
     {
       "player_id": "6918",
@@ -2223,12 +2171,12 @@
         }
       ],
       "decision_model": {
-        "overall": 50.3,
+        "overall": 50.1,
         "production": 6.1,
         "opportunity": 7.2,
         "role": 11,
         "roster_fit": 11.1,
-        "replacement_value": 5.2,
+        "replacement_value": 5.0,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -2236,7 +2184,7 @@
         "structural_demand_bonus": 7.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 43
+      "waiver_rank": 42
     },
     {
       "player_id": "4033",
@@ -2288,7 +2236,7 @@
         "structural_demand_bonus": 1.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 44
+      "waiver_rank": 43
     },
     {
       "player_id": "3257",
@@ -2340,7 +2288,7 @@
         "structural_demand_bonus": 0.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 45
+      "waiver_rank": 44
     },
     {
       "player_id": "5001",
@@ -2392,7 +2340,7 @@
         "structural_demand_bonus": 1.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 46
+      "waiver_rank": 45
     },
     {
       "player_id": "12483",
@@ -2444,7 +2392,7 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "WATCH",
-      "waiver_rank": 47
+      "waiver_rank": 46
     },
     {
       "player_id": "2359",
@@ -2483,12 +2431,12 @@
         }
       ],
       "decision_model": {
-        "overall": 48.4,
+        "overall": 48.2,
         "production": 6.8,
         "opportunity": 6.8,
         "role": 8,
         "roster_fit": 11.1,
-        "replacement_value": 5.4,
+        "replacement_value": 5.2,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "RISING",
@@ -2496,7 +2444,7 @@
         "structural_demand_bonus": 7.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 48
+      "waiver_rank": 47
     },
     {
       "player_id": "8172",
@@ -2548,59 +2496,7 @@
         "structural_demand_bonus": 1.0
       },
       "recommendation": "WATCH",
-      "waiver_rank": 49
-    },
-    {
-      "player_id": "12491",
-      "name": "Corey Kiner",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "NE",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
-      "performance": {
-        "games": 15,
-        "fppg": 3.04,
-        "last3_avg": 1.9,
-        "last3_points": [
-          1.1,
-          2.2,
-          2.4
-        ],
-        "targets": 0.0,
-        "carries": 19.0,
-        "receptions": 0.0,
-        "rush_yards": 57.0,
-        "rec_yards": 0.0,
-        "trend": -1.14
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "MIA"
-        }
-      ],
-      "decision_model": {
-        "overall": 46.6,
-        "production": 2.6,
-        "opportunity": 8.6,
-        "role": 11,
-        "roster_fit": 11.1,
-        "replacement_value": 4.3,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 15,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "WATCH",
-      "waiver_rank": 50
+      "waiver_rank": 48
     },
     {
       "player_id": "13274",
@@ -2652,7 +2548,59 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "WATCH",
-      "waiver_rank": 51
+      "waiver_rank": 49
+    },
+    {
+      "player_id": "12491",
+      "name": "Corey Kiner",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "NE",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "performance": {
+        "games": 15,
+        "fppg": 3.04,
+        "last3_avg": 1.9,
+        "last3_points": [
+          1.1,
+          2.2,
+          2.4
+        ],
+        "targets": 0.0,
+        "carries": 19.0,
+        "receptions": 0.0,
+        "rush_yards": 57.0,
+        "rec_yards": 0.0,
+        "trend": -1.14
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "MIA"
+        }
+      ],
+      "decision_model": {
+        "overall": 46.4,
+        "production": 2.6,
+        "opportunity": 8.6,
+        "role": 11,
+        "roster_fit": 11.1,
+        "replacement_value": 4.1,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 15,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "WATCH",
+      "waiver_rank": 50
     },
     {
       "player_id": "8188",
@@ -2704,59 +2652,7 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "WATCH",
-      "waiver_rank": 52
-    },
-    {
-      "player_id": "7567",
-      "name": "Kenny Gainwell",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "TB",
-      "status": "Inactive",
-      "injury_status": "IR",
-      "injury_body_part": "Shoulder",
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 4,
-      "performance": {
-        "games": 11,
-        "fppg": 6.21,
-        "last3_avg": 7.1,
-        "last3_points": [
-          9.1,
-          7.9,
-          4.3
-        ],
-        "targets": 12.0,
-        "carries": 9.0,
-        "receptions": 11.0,
-        "rush_yards": 32.0,
-        "rec_yards": 126.0,
-        "trend": 0.89
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "NO"
-        }
-      ],
-      "decision_model": {
-        "overall": 46.1,
-        "production": 9.6,
-        "opportunity": 9.5,
-        "role": 0,
-        "roster_fit": 11.1,
-        "replacement_value": 6.1,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 11,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "WATCH",
-      "waiver_rank": 53
+      "waiver_rank": 51
     },
     {
       "player_id": "13311",
@@ -2808,7 +2704,59 @@
         "structural_demand_bonus": 6.5
       },
       "recommendation": "WATCH",
-      "waiver_rank": 54
+      "waiver_rank": 52
+    },
+    {
+      "player_id": "7567",
+      "name": "Kenny Gainwell",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "TB",
+      "status": "Inactive",
+      "injury_status": "IR",
+      "injury_body_part": "Shoulder",
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 4,
+      "performance": {
+        "games": 11,
+        "fppg": 6.21,
+        "last3_avg": 7.1,
+        "last3_points": [
+          9.1,
+          7.9,
+          4.3
+        ],
+        "targets": 12.0,
+        "carries": 9.0,
+        "receptions": 11.0,
+        "rush_yards": 32.0,
+        "rec_yards": 126.0,
+        "trend": 0.89
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "NO"
+        }
+      ],
+      "decision_model": {
+        "overall": 45.9,
+        "production": 9.6,
+        "opportunity": 9.5,
+        "role": 0,
+        "roster_fit": 11.1,
+        "replacement_value": 5.9,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 11,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "WATCH",
+      "waiver_rank": 53
     },
     {
       "player_id": "5849",
@@ -2858,6 +2806,58 @@
         "trend": "RISING",
         "games_sampled": 6,
         "structural_demand_bonus": 0.0
+      },
+      "recommendation": "WATCH",
+      "waiver_rank": 54
+    },
+    {
+      "player_id": "13305",
+      "name": "Mike Washington Jr.",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "LV",
+      "status": "Active",
+      "injury_status": "Out",
+      "injury_body_part": "Concussion",
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 6,
+      "performance": {
+        "games": 15,
+        "fppg": 4.05,
+        "last3_avg": 5.13,
+        "last3_points": [
+          5.8,
+          6.4,
+          3.2
+        ],
+        "targets": 1.0,
+        "carries": 27.0,
+        "receptions": 1.0,
+        "rush_yards": 150.0,
+        "rec_yards": -1.0,
+        "trend": 1.08
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "KC"
+        }
+      ],
+      "decision_model": {
+        "overall": 45.8,
+        "production": 6.9,
+        "opportunity": 12.6,
+        "role": 0,
+        "roster_fit": 11.1,
+        "replacement_value": 5.2,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 15,
+        "structural_demand_bonus": 7.0
       },
       "recommendation": "WATCH",
       "waiver_rank": 55
@@ -3107,12 +3107,12 @@
         }
       ],
       "decision_model": {
-        "overall": 44.5,
+        "overall": 44.3,
         "production": 3.4,
         "opportunity": 6.3,
         "role": 10,
         "roster_fit": 11.1,
-        "replacement_value": 4.5,
+        "replacement_value": 4.3,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -3383,6 +3383,58 @@
       "waiver_rank": 65
     },
     {
+      "player_id": "12504",
+      "name": "Kaleb Johnson",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "GB",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 4,
+      "performance": {
+        "games": 11,
+        "fppg": 3.1,
+        "last3_avg": 1.73,
+        "last3_points": [
+          3.7,
+          1.2,
+          0.3
+        ],
+        "targets": 4.0,
+        "carries": 15.0,
+        "receptions": 1.0,
+        "rush_yards": 28.0,
+        "rec_yards": 19.0,
+        "trend": -1.37
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "DET"
+        }
+      ],
+      "decision_model": {
+        "overall": 43.1,
+        "production": 2.3,
+        "opportunity": 8.6,
+        "role": 8,
+        "roster_fit": 11.1,
+        "replacement_value": 4.1,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 11,
+        "structural_demand_bonus": 7.0
+      },
+      "recommendation": "DEEP STASH",
+      "waiver_rank": 66
+    },
+    {
       "player_id": "6039",
       "name": "Ty Johnson",
       "position": "RB",
@@ -3419,12 +3471,12 @@
         }
       ],
       "decision_model": {
-        "overall": 43.3,
+        "overall": 43.1,
         "production": 3.3,
         "opportunity": 4.5,
         "role": 11,
         "roster_fit": 11.1,
-        "replacement_value": 4.5,
+        "replacement_value": 4.3,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
@@ -3432,7 +3484,7 @@
         "structural_demand_bonus": 7.0
       },
       "recommendation": "DEEP STASH",
-      "waiver_rank": 66
+      "waiver_rank": 67
     },
     {
       "player_id": "8194",
@@ -3471,68 +3523,16 @@
         }
       ],
       "decision_model": {
-        "overall": 43.2,
+        "overall": 43.0,
         "production": 2.8,
         "opportunity": 5.4,
         "role": 10,
-        "roster_fit": 11.1,
-        "replacement_value": 4.4,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "STEADY",
-        "games_sampled": 3,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "DEEP STASH",
-      "waiver_rank": 67
-    },
-    {
-      "player_id": "12504",
-      "name": "Kaleb Johnson",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "GB",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 4,
-      "performance": {
-        "games": 11,
-        "fppg": 3.1,
-        "last3_avg": 1.73,
-        "last3_points": [
-          3.7,
-          1.2,
-          0.3
-        ],
-        "targets": 4.0,
-        "carries": 15.0,
-        "receptions": 1.0,
-        "rush_yards": 28.0,
-        "rec_yards": 19.0,
-        "trend": -1.37
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "DET"
-        }
-      ],
-      "decision_model": {
-        "overall": 43.2,
-        "production": 2.3,
-        "opportunity": 8.6,
-        "role": 8,
         "roster_fit": 11.1,
         "replacement_value": 4.2,
         "schedule": 2.5,
         "confidence": "HIGH",
         "trend": "STEADY",
-        "games_sampled": 11,
+        "games_sampled": 3,
         "structural_demand_bonus": 7.0
       },
       "recommendation": "DEEP STASH",
@@ -3643,58 +3643,6 @@
       "waiver_rank": 70
     },
     {
-      "player_id": "13337",
-      "name": "Emmett Johnson",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "KC",
-      "status": "Active",
-      "injury_status": null,
-      "injury_body_part": null,
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
-      "performance": {
-        "games": 15,
-        "fppg": 9.13,
-        "last3_avg": 2.2,
-        "last3_points": [
-          0.4,
-          1.9,
-          4.3
-        ],
-        "targets": 3.0,
-        "carries": 9.0,
-        "receptions": 2.0,
-        "rush_yards": 47.0,
-        "rec_yards": 9.0,
-        "trend": -6.93
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "LV"
-        }
-      ],
-      "decision_model": {
-        "overall": 42.6,
-        "production": 3.0,
-        "opportunity": 5.4,
-        "role": 11,
-        "roster_fit": 11.1,
-        "replacement_value": 4.4,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "FALLING",
-        "games_sampled": 15,
-        "structural_demand_bonus": 7.0
-      },
-      "recommendation": "DEEP STASH",
-      "waiver_rank": 71
-    },
-    {
       "player_id": "3155",
       "name": "Laquon Treadwell",
       "position": "WR",
@@ -3742,6 +3690,58 @@
         "trend": "STEADY",
         "games_sampled": 15,
         "structural_demand_bonus": 6.5
+      },
+      "recommendation": "DEEP STASH",
+      "waiver_rank": 71
+    },
+    {
+      "player_id": "13337",
+      "name": "Emmett Johnson",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "KC",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 2,
+      "performance": {
+        "games": 15,
+        "fppg": 9.13,
+        "last3_avg": 2.2,
+        "last3_points": [
+          0.4,
+          1.9,
+          4.3
+        ],
+        "targets": 3.0,
+        "carries": 9.0,
+        "receptions": 2.0,
+        "rush_yards": 47.0,
+        "rec_yards": 9.0,
+        "trend": -6.93
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "LV"
+        }
+      ],
+      "decision_model": {
+        "overall": 42.4,
+        "production": 3.0,
+        "opportunity": 5.4,
+        "role": 11,
+        "roster_fit": 11.1,
+        "replacement_value": 4.2,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "FALLING",
+        "games_sampled": 15,
+        "structural_demand_bonus": 7.0
       },
       "recommendation": "DEEP STASH",
       "waiver_rank": 72
@@ -3799,58 +3799,6 @@
       "waiver_rank": 73
     },
     {
-      "player_id": "4995",
-      "name": "Ian Thomas",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "LV",
-      "status": "Active",
-      "injury_status": "Questionable",
-      "injury_body_part": "Concussion",
-      "injury_notes": null,
-      "depth_chart_position": "TE",
-      "depth_chart_order": 2,
-      "performance": {
-        "games": 8,
-        "fppg": 4.69,
-        "last3_avg": 7.07,
-        "last3_points": [
-          8.4,
-          2.3,
-          10.5
-        ],
-        "targets": 12.0,
-        "carries": 0.0,
-        "receptions": 11.0,
-        "rush_yards": 0.0,
-        "rec_yards": 97.0,
-        "trend": 2.38
-      },
-      "upcoming_schedule": [
-        {
-          "week": 18,
-          "opponent": "KC"
-        }
-      ],
-      "decision_model": {
-        "overall": 42.0,
-        "production": 9.5,
-        "opportunity": 5.4,
-        "role": 7.7,
-        "roster_fit": 9.3,
-        "replacement_value": 5.7,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "RISING",
-        "games_sampled": 8,
-        "structural_demand_bonus": 1.0
-      },
-      "recommendation": "DEEP STASH",
-      "waiver_rank": 74
-    },
-    {
       "player_id": "3634",
       "name": "Kalif Raymond",
       "position": "WR",
@@ -3897,6 +3845,58 @@
         "confidence": "HIGH",
         "trend": "STEADY",
         "games_sampled": 15,
+        "structural_demand_bonus": 6.5
+      },
+      "recommendation": "DEEP STASH",
+      "waiver_rank": 74
+    },
+    {
+      "player_id": "4981",
+      "name": "Calvin Ridley",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "TEN",
+      "status": "Active",
+      "injury_status": null,
+      "injury_body_part": null,
+      "injury_notes": null,
+      "depth_chart_position": "LWR",
+      "depth_chart_order": 2,
+      "performance": {
+        "games": 11,
+        "fppg": 3.96,
+        "last3_avg": 4.93,
+        "last3_points": [
+          0.0,
+          1.7,
+          13.1
+        ],
+        "targets": 12.0,
+        "carries": 0.0,
+        "receptions": 7.0,
+        "rush_yards": 0.0,
+        "rec_yards": 113.0,
+        "trend": 0.97
+      },
+      "upcoming_schedule": [
+        {
+          "week": 18,
+          "opponent": "HOU"
+        }
+      ],
+      "decision_model": {
+        "overall": 41.6,
+        "production": 6.7,
+        "opportunity": 5.4,
+        "role": 11,
+        "roster_fit": 5.7,
+        "replacement_value": 3.5,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "STEADY",
+        "games_sampled": 11,
         "structural_demand_bonus": 6.5
       },
       "recommendation": "DEEP STASH",
@@ -4231,6 +4231,24 @@
       }
     },
     {
+      "manager": "Jibb1e",
+      "target": "Zach Charbonnet",
+      "position": "RB",
+      "model": {
+        "overall": 92.2,
+        "production": 21.9,
+        "opportunity": 25,
+        "role": 20,
+        "roster_fit": 7.5,
+        "replacement_value": 6.6,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "RISING",
+        "games_sampled": 7,
+        "structural_demand_bonus": 7.0
+      }
+    },
+    {
       "manager": "marbs1",
       "target": "Blake Corum",
       "position": "RB",
@@ -4371,6 +4389,24 @@
         "confidence": "HIGH",
         "trend": "RISING",
         "games_sampled": 11,
+        "structural_demand_bonus": 6.5
+      }
+    },
+    {
+      "manager": "MVICO",
+      "target": "Khalil Shakir",
+      "position": "WR",
+      "model": {
+        "overall": 81.3,
+        "production": 25.0,
+        "opportunity": 11.7,
+        "role": 20,
+        "roster_fit": 7.5,
+        "replacement_value": 6.4,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "RISING",
+        "games_sampled": 15,
         "structural_demand_bonus": 6.5
       }
     },
@@ -4520,6 +4556,24 @@
     },
     {
       "manager": "Jibb1e",
+      "target": "Trey McBride",
+      "position": "TE",
+      "model": {
+        "overall": 59.3,
+        "production": 12.2,
+        "opportunity": 10.8,
+        "role": 20,
+        "roster_fit": 7.5,
+        "replacement_value": 6.4,
+        "schedule": 2.5,
+        "confidence": "HIGH",
+        "trend": "FALLING",
+        "games_sampled": 15,
+        "structural_demand_bonus": 1.0
+      }
+    },
+    {
+      "manager": "Jibb1e",
       "target": "Cade Otton",
       "position": "TE",
       "model": {
@@ -4545,24 +4599,6 @@
         "production": 11.2,
         "opportunity": 6.3,
         "role": 20,
-        "roster_fit": 7.5,
-        "replacement_value": 6.4,
-        "schedule": 2.5,
-        "confidence": "HIGH",
-        "trend": "FALLING",
-        "games_sampled": 15,
-        "structural_demand_bonus": 1.0
-      }
-    },
-    {
-      "manager": "Jibb1e",
-      "target": "Trey McBride",
-      "position": "TE",
-      "model": {
-        "overall": 53.3,
-        "production": 12.2,
-        "opportunity": 10.8,
-        "role": 14.0,
         "roster_fit": 7.5,
         "replacement_value": 6.4,
         "schedule": 2.5,
